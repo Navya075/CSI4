@@ -41,9 +41,6 @@
     color: #FFFFFF;
     text-shadow: 0 0 8px rgba(255, 255, 255, 0.5);
   }
-
-  /* Custom selection for the hidden message specifically if needed, 
-     but prompt asks for general selection behavior that reveals text. */
 }
 
 .stars-container {
@@ -64,12 +61,12 @@
 }
 
 .hidden-text {
-  color: #1D151E; /* Matches background exactly */
+  color: transparent; /* Use transparent to ensure 0% visibility against gradients */
   user-select: text;
   transition: text-shadow 0.3s ease;
 }
 
 .cosmic-heading {
-  color: #5c00b8; /* A slightly more visible version of the primary color for legibility while keeping the "mysterious" vibe */
+  color: #5c00b8; 
   text-shadow: 0 0 20px rgba(92, 0, 184, 0.3);
 }
