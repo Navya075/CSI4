@@ -54,11 +54,11 @@ export default function SuccessPage() {
           <h1 className="text-6xl md:text-8xl font-black tracking-tighter uppercase cosmic-heading">
             CONGRATS!
           </h1>
-          <h2 className="text-2xl md:text-4xl font-light tracking-[0.3em] text-white opacity-90">
-            YOU UNLOCKED THE SECRET
+          <h2 className="text-2xl md:text-4xl font-light tracking-[0.3em] text-white opacity-90 uppercase">
+            CHAPTER 3 COMPLETED
           </h2>
-          <p className="text-[#3862F7] text-lg font-medium tracking-widest uppercase opacity-60">
-            The hidden truth is now clear.
+          <p className="text-[#3862F7] text-lg font-medium tracking-widest uppercase opacity-60 max-w-2xl mx-auto">
+            You have decoded the ancient script and mastered the elements.
           </p>
         </div>
 
