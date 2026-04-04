@@ -59,7 +59,7 @@ export default function Home() {
             Uses color: transparent from globals.css to be truly invisible until selected.
           */}
           <p className="hidden-text text-2xl md:text-4xl font-bold tracking-[0.5em] transition-all duration-300">
-            Q@ W# E$ R%
+            (Q$ W& ^!)
           </p>
         </div>
 

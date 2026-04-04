@@ -27,7 +27,8 @@ export default function VerifyCode() {
 
   const handleVerify = (e: React.FormEvent) => {
     e.preventDefault();
-    if (code.trim().toUpperCase() === 'Q@ W# E$ R%') {
+    // Answer is 9Q4 W7 610
+    if (code.trim().toUpperCase() === '9Q4 W7 610') {
       setStatus('success');
     } else {
       setStatus('error');
@@ -72,7 +73,7 @@ export default function VerifyCode() {
               <div className="space-y-2">
                 <Input
                   type="text"
-                  placeholder="X# Y$ Z% ..."
+                  placeholder="CODE SEQUENCE"
                   value={code}
                   onChange={(e) => {
                     setCode(e.target.value);
