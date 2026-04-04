@@ -55,7 +55,7 @@ export default function SuccessPage() {
             CONGRATS
           </h1>
           <h2 className="text-2xl md:text-4xl font-light tracking-[0.3em] text-white opacity-90 uppercase">
-            u have completed the final round
+            YOU have completed the final round
           </h2>
           <p className="text-[#3862F7] text-lg font-medium tracking-widest uppercase opacity-60 max-w-2xl mx-auto">
             You have decoded the ancient script and mastered the elements.
