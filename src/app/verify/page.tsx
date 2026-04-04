@@ -65,9 +65,9 @@ export default function VerifyCode() {
 
         <Card className="bg-black/40 border-[#2D005A] backdrop-blur-xl shadow-2xl">
           <CardHeader className="text-center">
-            <CardTitle className="text-2xl font-bold tracking-widest text-white uppercase">Cipher Entry</CardTitle>
+            <CardTitle className="text-2xl font-bold tracking-widest text-white uppercase">Enter the Key</CardTitle>
             <CardDescription className="text-[#3862F7] opacity-80">
-              Enter the secret code you discovered in the shadows.
+              Enter the cosmic code you discovered in the shadows.
             </CardDescription>
           </CardHeader>
           <CardContent className="space-y-6">
@@ -97,7 +97,7 @@ export default function VerifyCode() {
               <Alert variant="destructive" className="bg-red-900/20 border-red-500/50 flex items-center gap-2">
                 <ShieldAlert className="h-4 w-4" />
                 <AlertDescription className="font-medium">
-                  That code doesn't work. Try again.
+                  Incorrect code sequence.
                 </AlertDescription>
               </Alert>
             )}
