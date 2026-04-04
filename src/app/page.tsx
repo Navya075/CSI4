@@ -1,15 +1,22 @@
-import React from 'react';
+'use client';
+
+import React, { useState, useEffect } from 'react';
+import Link from 'next/link';
 
 export default function Home() {
-  // Generating some "stars" for the background decoration
-  const stars = Array.from({ length: 100 }).map((_, i) => ({
-    id: i,
-    top: `${Math.random() * 100}%`,
-    left: `${Math.random() * 100}%`,
-    size: `${Math.random() * 2 + 1}px`,
-    duration: `${Math.random() * 3 + 2}s`,
-    delay: `${Math.random() * 5}s`,
-  }));
+  const [stars, setStars] = useState<{ id: number; top: string; left: string; size: string; duration: string; delay: string }[]>([]);
+
+  useEffect(() => {
+    const generatedStars = Array.from({ length: 100 }).map((_, i) => ({
+      id: i,
+      top: `${Math.random() * 100}%`,
+      left: `${Math.random() * 100}%`,
+      size: `${Math.random() * 2 + 1}px`,
+      duration: `${Math.random() * 3 + 2}s`,
+      delay: `${Math.random() * 5}s`,
+    }));
+    setStars(generatedStars);
+  }, []);
 
   return (
     <main className="relative min-h-screen flex flex-col items-center justify-center p-4 selection:bg-[#3862F7] selection:text-white">
@@ -39,7 +46,7 @@ export default function Home() {
       <div className="relative z-10 text-center space-y-8 max-w-2xl animate-float">
         <div className="space-y-4">
           <h1 className="text-4xl md:text-6xl font-bold tracking-widest uppercase cosmic-heading">
-            Round 3 - SPACE
+            ROUND-SPACE
           </h1>
           <p className="text-lg md:text-xl font-light tracking-wide text-[#2D005A] opacity-60 italic">
             "Not everything is meant to be seen."
@@ -49,16 +56,24 @@ export default function Home() {
         <div className="pt-12">
           {/* 
             The hidden message. 
-            Default color is set in CSS to match background exactly (#1D151E).
-            Selection styling in globals.css makes it visible.
+            Uses color: transparent from globals.css to be truly invisible until selected.
           */}
-          <p className="hidden-text text-2xl md:text-3xl font-bold tracking-tighter transition-all duration-300">
-            THE KEY IS 2
+          <p className="hidden-text text-2xl md:text-4xl font-bold tracking-[0.5em] transition-all duration-300">
+            Q@ W# E$ R%
           </p>
+        </div>
+
+        <div className="pt-16">
+          <Link 
+            href="/verify" 
+            className="text-[#3862F7] text-sm uppercase tracking-widest hover:text-white transition-colors duration-300 border border-[#3862F7]/30 px-6 py-2 rounded-full hover:bg-[#3862F7]/10"
+          >
+            Enter the Void
+          </Link>
         </div>
       </div>
 
-      {/* Instructions Overlay (Subtle) */}
+      {/* Instructions Overlay */}
       <footer className="absolute bottom-8 text-[#2D005A] text-xs opacity-20 uppercase tracking-[0.2em] pointer-events-none">
         Deep in the void, shadows reveal the truth.
       </footer>
