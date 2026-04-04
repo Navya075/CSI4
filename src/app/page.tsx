@@ -48,7 +48,7 @@ export default function Home() {
           <h1 className="text-4xl md:text-6xl font-bold tracking-widest uppercase cosmic-heading">
             ROUND-SPACE
           </h1>
-          <p className="text-lg md:text-xl font-light tracking-wide text-[#2D005A] opacity-60 italic">
+          <p className="text-lg md:text-xl font-light tracking-wide text-white/50 italic">
             "Not everything is meant to be seen."
           </p>
         </div>
