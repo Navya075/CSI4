@@ -52,10 +52,10 @@ export default function SuccessPage() {
 
         <div className="space-y-6">
           <h1 className="text-6xl md:text-8xl font-black tracking-tighter uppercase cosmic-heading">
-            CONGRATS!
+            CONGRATS
           </h1>
           <h2 className="text-2xl md:text-4xl font-light tracking-[0.3em] text-white opacity-90 uppercase">
-            CHAPTER 3 COMPLETED
+            u have completed the final round
           </h2>
           <p className="text-[#3862F7] text-lg font-medium tracking-widest uppercase opacity-60 max-w-2xl mx-auto">
             You have decoded the ancient script and mastered the elements.
@@ -85,7 +85,7 @@ export default function SuccessPage() {
       </div>
 
       <footer className="absolute bottom-8 text-[#3862F7] text-[10px] uppercase tracking-[0.5em] opacity-30">
-        CHAPTER COMPLETE // THE PATH IS OPEN
+        FINAL ROUND COMPLETE // THE PATH IS OPEN
       </footer>
     </main>
   );
