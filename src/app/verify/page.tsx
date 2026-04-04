@@ -4,13 +4,15 @@ import React, { useState, useEffect } from 'react';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
-import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert';
-import { ShieldAlert, CheckCircle2, ArrowLeft } from 'lucide-react';
+import { Alert, AlertDescription } from '@/components/ui/alert';
+import { ShieldAlert, ArrowLeft } from 'lucide-react';
 import Link from 'next/link';
+import { useRouter } from 'next/navigation';
 
 export default function VerifyCode() {
+  const router = useRouter();
   const [code, setCode] = useState('');
-  const [status, setStatus] = useState<'idle' | 'success' | 'error'>('idle');
+  const [status, setStatus] = useState<'idle' | 'error'>('idle');
   const [stars, setStars] = useState<{ id: number; top: string; left: string; size: string; duration: string; delay: string }[]>([]);
 
   useEffect(() => {
@@ -29,7 +31,7 @@ export default function VerifyCode() {
     e.preventDefault();
     // Answer is 9Q4 W7 610
     if (code.trim().toUpperCase() === '9Q4 W7 610') {
-      setStatus('success');
+      router.push('/success');
     } else {
       setStatus('error');
     }
@@ -79,7 +81,7 @@ export default function VerifyCode() {
                     setCode(e.target.value);
                     if (status !== 'idle') setStatus('idle');
                   }}
-                  className="bg-black/60 border-[#2D005A] text-white text-center tracking-widest focus:ring-[#3862F7] placeholder:text-[#2D005A]/50"
+                  className="bg-black/60 border-[#2D005A] text-white text-center tracking-widest focus:ring-[#3862F7] placeholder:text-[#2D005A]/50 uppercase"
                   autoFocus
                 />
               </div>
@@ -91,22 +93,11 @@ export default function VerifyCode() {
               </Button>
             </form>
 
-            {status === 'success' && (
-              <Alert className="bg-green-900/20 border-green-500/50 text-green-400">
-                <CheckCircle2 className="h-4 w-4" />
-                <AlertTitle>Success!</AlertTitle>
-                <AlertDescription>
-                  Congrats ch 3 completed. The transmission is clear.
-                </AlertDescription>
-              </Alert>
-            )}
-
             {status === 'error' && (
-              <Alert variant="destructive" className="bg-red-900/20 border-red-500/50">
+              <Alert variant="destructive" className="bg-red-900/20 border-red-500/50 flex items-center gap-2">
                 <ShieldAlert className="h-4 w-4" />
-                <AlertTitle>Access Denied</AlertTitle>
-                <AlertDescription>
-                  Incorrect code sequence. The void rejects your input.
+                <AlertDescription className="font-medium">
+                  Incorrect code sequence.
                 </AlertDescription>
               </Alert>
             )}
