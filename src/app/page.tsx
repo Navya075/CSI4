@@ -48,7 +48,7 @@ export default function Home() {
           <h1 className="text-4xl md:text-6xl font-bold tracking-widest uppercase cosmic-heading">
             ROUND-SPACE
           </h1>
-          <p className="text-lg md:text-xl font-light tracking-wide text-white/50 italic">
+          <p className="text-lg md:text-xl font-medium tracking-wide text-white/70 italic">
             "Not everything is meant to be seen."
           </p>
         </div>
@@ -59,7 +59,7 @@ export default function Home() {
             Uses color: transparent from globals.css to be truly invisible until selected.
           */}
           <p className="hidden-text text-2xl md:text-4xl font-bold tracking-[0.5em] transition-all duration-300">
-            (Q$ W& ^!)
+            Q@*D^
           </p>
         </div>
 

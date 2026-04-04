@@ -29,8 +29,8 @@ export default function VerifyCode() {
 
   const handleVerify = (e: React.FormEvent) => {
     e.preventDefault();
-    // Answer is 9Q4 W7 610
-    if (code.trim().toUpperCase() === '9Q4 W7 610') {
+    // Answer is Q28D6
+    if (code.trim().toUpperCase() === 'Q28D6') {
       router.push('/success');
     } else {
       setStatus('error');
