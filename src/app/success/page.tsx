@@ -55,21 +55,21 @@ export default function SuccessPage() {
             CONGRATS!
           </h1>
           <h2 className="text-2xl md:text-4xl font-light tracking-[0.3em] text-white opacity-90">
-            CHAPTER 3 COMPLETED
+            YOU UNLOCKED THE SECRET
           </h2>
           <p className="text-[#3862F7] text-lg font-medium tracking-widest uppercase opacity-60">
-            The Transmission has been stabilized.
+            The hidden truth is now clear.
           </p>
         </div>
 
         <div className="flex flex-wrap justify-center gap-8 pt-8">
           <div className="flex flex-col items-center space-y-2">
             <Rocket className="w-8 h-8 text-[#3862F7]" />
-            <span className="text-[10px] uppercase tracking-[0.2em] text-white/40">Voyage Successful</span>
+            <span className="text-[10px] uppercase tracking-[0.2em] text-white/40">Path Unlocked</span>
           </div>
           <div className="flex flex-col items-center space-y-2">
             <Star className="w-8 h-8 text-[#3862F7]" />
-            <span className="text-[10px] uppercase tracking-[0.2em] text-white/40">Master Decipher</span>
+            <span className="text-[10px] uppercase tracking-[0.2em] text-white/40">Master Decoder</span>
           </div>
         </div>
 
@@ -78,14 +78,14 @@ export default function SuccessPage() {
             href="/" 
             className="group relative inline-flex items-center justify-center px-12 py-4 font-bold text-white transition-all duration-300 bg-transparent border-2 border-[#3862F7] rounded-full hover:bg-[#3862F7] overflow-hidden"
           >
-            <span className="relative z-10 tracking-[0.4em] uppercase text-sm">End Transmission</span>
+            <span className="relative z-10 tracking-[0.4em] uppercase text-sm">Finish Chapter</span>
             <div className="absolute inset-0 w-0 h-full transition-all duration-300 bg-[#3862F7] group-hover:w-full" />
           </Link>
         </div>
       </div>
 
       <footer className="absolute bottom-8 text-[#3862F7] text-[10px] uppercase tracking-[0.5em] opacity-30">
-        SYSTEM CLEAR // NULL SECTOR SECURED
+        CHAPTER COMPLETE // THE PATH IS OPEN
       </footer>
     </main>
   );

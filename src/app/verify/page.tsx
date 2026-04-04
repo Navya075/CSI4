@@ -60,14 +60,14 @@ export default function VerifyCode() {
       <div className="relative z-10 w-full max-w-md animate-float">
         <Link href="/" className="inline-flex items-center text-[#3862F7] text-sm mb-8 hover:text-white transition-colors">
           <ArrowLeft className="w-4 h-4 mr-2" />
-          BACK TO VOID
+          GO BACK
         </Link>
 
         <Card className="bg-black/40 border-[#2D005A] backdrop-blur-xl shadow-2xl">
           <CardHeader className="text-center">
-            <CardTitle className="text-2xl font-bold tracking-widest text-white uppercase">Authentication</CardTitle>
+            <CardTitle className="text-2xl font-bold tracking-widest text-white uppercase">Cipher Entry</CardTitle>
             <CardDescription className="text-[#3862F7] opacity-80">
-              Enter the cosmic sequence hidden in the shadows.
+              Enter the secret code you discovered in the shadows.
             </CardDescription>
           </CardHeader>
           <CardContent className="space-y-6">
@@ -75,7 +75,7 @@ export default function VerifyCode() {
               <div className="space-y-2">
                 <Input
                   type="text"
-                  placeholder="CODE SEQUENCE"
+                  placeholder="TYPE THE CODE HERE"
                   value={code}
                   onChange={(e) => {
                     setCode(e.target.value);
@@ -89,7 +89,7 @@ export default function VerifyCode() {
                 type="submit" 
                 className="w-full bg-[#3862F7] hover:bg-[#3862F7]/80 text-white font-bold tracking-widest transition-all duration-300"
               >
-                VERIFY CIPHER
+                UNLOCK
               </Button>
             </form>
 
@@ -97,7 +97,7 @@ export default function VerifyCode() {
               <Alert variant="destructive" className="bg-red-900/20 border-red-500/50 flex items-center gap-2">
                 <ShieldAlert className="h-4 w-4" />
                 <AlertDescription className="font-medium">
-                  Incorrect code sequence.
+                  That code doesn't work. Try again.
                 </AlertDescription>
               </Alert>
             )}
