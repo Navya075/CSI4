@@ -48,27 +48,27 @@ export default function RevealPage() {
           </div>
         </div>
 
-        <div className="space-y-6">
-          <h2 className="text-xl md:text-2xl font-light tracking-[0.4em] text-white/60 uppercase">
-            The truth revealed
+        <div className="space-y-4 max-w-lg mx-auto">
+          <h2 className="text-sm md:text-base font-light tracking-[0.2em] text-white/50 uppercase leading-relaxed">
+            The final part of the code has been revealed
           </h2>
-          <h1 className="text-5xl md:text-7xl font-bold tracking-widest uppercase cosmic-heading">
-            THE KEY IS 2
+          <h1 className="text-[8rem] md:text-[12rem] font-black tracking-tighter uppercase cosmic-heading leading-none drop-shadow-[0_0_40px_rgba(92,0,184,0.4)]">
+            R
           </h1>
         </div>
 
-        <div className="pt-16">
+        <div className="pt-12">
           <Link 
             href="/success" 
             className="group relative inline-flex items-center justify-center px-10 py-3 font-bold text-white transition-all duration-300 bg-transparent border border-[#3862F7]/50 rounded-full hover:bg-[#3862F7] hover:border-[#3862F7]"
           >
-            <span className="relative z-10 tracking-[0.3em] uppercase text-xs">Claim Victory</span>
+            <span className="relative z-10 tracking-[0.3em] uppercase text-xs">Proceed to Completion</span>
           </Link>
         </div>
       </div>
 
       <footer className="absolute bottom-8 text-[#2D005A] text-[10px] uppercase tracking-[0.4em] opacity-40">
-        TRANSITIONING TO FINAL STAGE
+        FINAL ROUND SEQUENCE // TERMINATING CIPHER
       </footer>
     </main>
   );
