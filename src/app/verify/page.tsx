@@ -31,7 +31,7 @@ export default function VerifyCode() {
     e.preventDefault();
     // Answer is Q28D6
     if (code.trim().toUpperCase() === 'Q28D6') {
-      router.push('/success');
+      router.push('/reveal');
     } else {
       setStatus('error');
     }
