@@ -48,9 +48,14 @@ export default function Home() {
           <h1 className="text-4xl md:text-6xl font-bold tracking-widest uppercase cosmic-heading">
             ROUND-SPACE
           </h1>
-          <p className="text-lg md:text-xl font-medium tracking-wide text-white/90 italic">
-            "Not everything is meant to be seen."
-          </p>
+          <div className="space-y-2">
+            <p className="text-lg md:text-xl font-medium tracking-wide text-white/90 italic">
+              "Not everything is meant to be seen."
+            </p>
+            <p className="text-xs md:text-sm font-light tracking-[0.3em] text-white/40 uppercase">
+              Try to uncover what lies beneath the surface.
+            </p>
+          </div>
         </div>
 
         <div className="pt-12">
