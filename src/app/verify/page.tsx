@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
@@ -11,6 +11,7 @@ import { useRouter } from 'next/navigation';
 
 export default function VerifyCode() {
   const router = useRouter();
+  const inputRef = useRef<HTMLInputElement>(null);
   const [code, setCode] = useState('');
   const [status, setStatus] = useState<'idle' | 'error'>('idle');
   const [stars, setStars] = useState<{ id: number; top: string; left: string; size: string; duration: string; delay: string }[]>([]);
@@ -25,6 +26,9 @@ export default function VerifyCode() {
       delay: `${Math.random() * 5}s`,
     }));
     setStars(generatedStars);
+    
+    // Focus the input after hydration to avoid browser-injected attribute mismatches
+    inputRef.current?.focus();
   }, []);
 
   const handleVerify = (e: React.FormEvent) => {
@@ -74,6 +78,7 @@ export default function VerifyCode() {
             <form onSubmit={handleVerify} className="space-y-4">
               <div className="space-y-2">
                 <Input
+                  ref={inputRef}
                   type="text"
                   placeholder="TYPE THE CODE HERE"
                   value={code}
@@ -82,7 +87,6 @@ export default function VerifyCode() {
                     if (status !== 'idle') setStatus('idle');
                   }}
                   className="bg-black/60 border-[#2D005A] text-white text-center tracking-widest focus:ring-[#3862F7] placeholder:text-[#2D005A]/50 uppercase"
-                  autoFocus
                 />
               </div>
               <Button 
