@@ -1,8 +1,7 @@
 'use client';
 
 import React, { useState, useEffect } from 'react';
-import { Trophy, Sparkles, Star, Rocket } from 'lucide-react';
-import Link from 'next/link';
+import { Sparkles, Star, Rocket } from 'lucide-react';
 
 export default function RevealPage() {
   const [stars, setStars] = useState<{ id: number; top: string; left: string; size: string; duration: string; delay: string }[]>([]);
@@ -40,52 +39,40 @@ export default function RevealPage() {
       </div>
 
       {/* Galactic Glow */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-blue-600/20 rounded-full blur-[150px] pointer-events-none animate-pulse" />
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[400px] h-[400px] bg-purple-600/20 rounded-full blur-[100px] pointer-events-none" />
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-blue-600/10 rounded-full blur-[150px] pointer-events-none animate-pulse" />
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[400px] h-[400px] bg-purple-600/10 rounded-full blur-[100px] pointer-events-none" />
 
       <div className="relative z-10 text-center space-y-12 animate-in fade-in zoom-in duration-1000">
-        <div className="flex justify-center space-x-4 mb-8">
-          <Sparkles className="w-12 h-12 text-yellow-400 animate-bounce delay-100" />
-          <Trophy className="w-20 h-20 text-[#3862F7] animate-pulse" />
-          <Sparkles className="w-12 h-12 text-yellow-400 animate-bounce delay-300" />
+        <div className="flex justify-center space-x-6 mb-8">
+          <Sparkles className="w-10 h-10 text-yellow-400/60 animate-bounce delay-100" />
+          <Star className="w-12 h-12 text-[#3862F7] animate-pulse" />
+          <Sparkles className="w-10 h-10 text-yellow-400/60 animate-bounce delay-300" />
         </div>
 
-        <div className="space-y-6">
-           <h2 className="text-sm md:text-base font-light tracking-[0.2em] text-white/50 uppercase leading-relaxed">
+        <div className="space-y-8">
+           <p className="text-sm md:text-base font-light tracking-[0.3em] text-white/50 uppercase">
             The final part of the code has been revealed
-          </h2>
-          <h1 className="text-6xl md:text-8xl font-black tracking-tighter uppercase cosmic-heading">
-            CONGRATS
+          </p>
+          
+          <h1 className="text-8xl md:text-[12rem] font-black tracking-tighter uppercase cosmic-heading animate-pulse">
+            R
           </h1>
-          <p className="text-[#3862F7] text-lg font-medium tracking-widest uppercase opacity-60 max-w-2xl mx-auto">
-            You have mastered all 5 elements.
+
+          <p className="text-[#3862F7] text-lg md:text-xl font-medium tracking-[0.4em] uppercase opacity-80 max-w-2xl mx-auto">
+            YOU HAVE MASTERED ALL 5 ELEMENTS.
           </p>
         </div>
 
-        <div className="flex flex-wrap justify-center gap-8 pt-8">
-          <div className="flex flex-col items-center space-y-2">
-            <Rocket className="w-8 h-8 text-[#3862F7]" />
-            <span className="text-[10px] uppercase tracking-[0.2em] text-white/40">Path Unlocked</span>
+        <div className="flex justify-center gap-12 pt-12">
+          <div className="flex flex-col items-center space-y-3">
+            <Rocket className="w-8 h-8 text-[#3862F7] opacity-50" />
+            <span className="text-[10px] uppercase tracking-[0.3em] text-white/30">Journey Complete</span>
           </div>
-          <div className="flex flex-col items-center space-y-2">
-            <Star className="w-8 h-8 text-[#3862F7]" />
-            <span className="text-[10px] uppercase tracking-[0.2em] text-white/40">Master Decoder</span>
-          </div>
-        </div>
-
-        <div className="pt-16">
-          <Link 
-            href="/" 
-            className="group relative inline-flex items-center justify-center px-12 py-4 font-bold text-white transition-all duration-300 bg-transparent border-2 border-[#3862F7] rounded-full hover:bg-[#3862F7] overflow-hidden"
-          >
-            <span className="relative z-10 tracking-[0.4em] uppercase text-sm">Finish Chapter</span>
-            <div className="absolute inset-0 w-0 h-full transition-all duration-300 bg-[#3862F7] group-hover:w-full" />
-          </Link>
         </div>
       </div>
 
-      <footer className="absolute bottom-8 text-[#3862F7] text-[10px] uppercase tracking-[0.5em] opacity-30">
-        FINAL ROUND COMPLETE // THE PATH IS OPEN
+      <footer className="absolute bottom-8 text-[#3862F7] text-[10px] uppercase tracking-[0.6em] opacity-20">
+        FINAL SEQUENCE IDENTIFIED // VOID STABILIZED
       </footer>
     </main>
   );
