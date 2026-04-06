@@ -77,11 +77,6 @@ export default function Home() {
           </Link>
         </div>
       </div>
-
-      {/* Instructions Overlay */}
-      <footer className="absolute bottom-8 text-[#2D005A] text-xs opacity-20 uppercase tracking-[0.2em] pointer-events-none">
-        Deep in the void, shadows reveal the truth.
-      </footer>
     </main>
   );
 }
