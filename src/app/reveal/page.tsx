@@ -65,7 +65,7 @@ export default function RevealPage() {
       </div>
 
       <footer className="absolute bottom-8 text-[#3862F7] text-[10px] uppercase tracking-[0.6em] opacity-20">
-        FINAL SEQUENCE IDENTIFIED // VOID STABILIZED
+        Push all you have… then the code will pop
       </footer>
     </main>
   );
