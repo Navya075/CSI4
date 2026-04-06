@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useState, useEffect } from 'react';
-import { Sparkles, Star, Rocket } from 'lucide-react';
+import { Sparkles, Star } from 'lucide-react';
 
 export default function RevealPage() {
   const [stars, setStars] = useState<{ id: number; top: string; left: string; size: string; duration: string; delay: string }[]>([]);
@@ -61,13 +61,6 @@ export default function RevealPage() {
           <p className="text-[#3862F7] text-lg md:text-xl font-medium tracking-[0.4em] uppercase opacity-80 max-w-2xl mx-auto">
             YOU HAVE MASTERED ALL 5 ELEMENTS.
           </p>
-        </div>
-
-        <div className="flex justify-center gap-12 pt-12">
-          <div className="flex flex-col items-center space-y-3">
-            <Rocket className="w-8 h-8 text-[#3862F7] opacity-50" />
-            <span className="text-[10px] uppercase tracking-[0.3em] text-white/30">Journey Complete</span>
-          </div>
         </div>
       </div>
 
